@@ -16,11 +16,12 @@
 > whoami
   curious about how computers work, every layer of them —
   low-level systems & embedded tools, web interfaces,
-  game engines, numerical computing, machine learning.
+  game engines, numerical computing, machine learning
 
 > where's the code?
-  mostly local. github is just a small public note.
-  not every experiment needs to become a repository.
+  mostly local sry
+
+This README was written by an AI  Im not that good, so dont listen to its bullshit
 ```
 
 ---
