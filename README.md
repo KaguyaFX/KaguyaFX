@@ -22,6 +22,7 @@
   mostly local sry
 
 This README was written by an AI  Im not that good, so dont listen to its bullshit
+I dont like writing this kind of stuff its completely useless
 ```
 
 ---
